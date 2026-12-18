@@ -1,6 +1,6 @@
 # Upper Bound for Tao's Optimization Constant 6a ($C_{6a} \le 1/2$)
 
-Machine-checked Lean 4 + Mathlib formalization of `Constant6a.c6a_upper_bound`, by **Samuel Bevins** and **Yunus Bidav**, prepared for the Palomar registry (`submit.palomar-registry.org`) and `google-deepmind/formal-conjectures`.
+Machine-checked Lean 4 + Mathlib formalization of `Constant6a.c6a_upper_bound`, by **Samuel Bevins** and **Yunus Bidav**, prepared for the Palomar registry (submission form: https://submit.palomar-registry.org/) and `google-deepmind/formal-conjectures`.
 
 ## Mathematical Statement
 

@@ -3,7 +3,7 @@
  "packages":
  [{"type": "path",
    "scope": "",
-   "name": "PalomarTemplate",
+   "name": "Constant6aUpperBound",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../",
