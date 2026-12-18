@@ -1,6 +1,6 @@
 # Upper Bound for Tao's Optimization Constant 6a
 
-Machine-checked Lean 4 and Mathlib formalization of `Constant6a.c6a_upper_bound` ($C_{6a} \le \frac{1}{2}$), by **Samuel Bevins** and **Yunus Bidav**, matching the target statement in [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures).
+Machine-checked Lean 4 and Mathlib formalization of `Constant6a.c6a_upper_bound` ($C_{6a} \le \frac{1}{2}$), matching [`FormalConjectures/OptimizationConstants/6a.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OptimizationConstants/6a.lean) in [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures).
 
 ## Mathematical Statement & Proof
 
@@ -10,7 +10,7 @@ Let $\mathcal{U}$ denote the collection of all finite families $A \neq \lbrace \
 C_{6a} = \sup \left\{ c \in \mathbb{R} \;\middle|\; \forall A \in \mathcal{U},\ \exists i \in \mathbb{N},\ c\,|A| \le |\{x \in A : i \in x\}| \right\}.
 ```
 
-In `Challenge.lean` (copied verbatim from `FormalConjectures/OptimizationConstants/6a.lean` [[FC2026]](#references)), the constant and target upper bound are stated as:
+In `Challenge.lean` (copied verbatim from [`FormalConjectures/OptimizationConstants/6a.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OptimizationConstants/6a.lean) [[FC2026]](#references)), the constant and target upper bound are stated as:
 
 ```lean
 noncomputable def C6a : ℝ :=
@@ -35,7 +35,7 @@ Because $A \neq \lbrace \emptyset \rbrace$, $A$ is closed under unions, and ${|A
 
 ## Upstream Fidelity (`google-deepmind/formal-conjectures`)
 
-The definition `Constant6a.C6a` and theorem statement `Constant6a.c6a_upper_bound` in `Challenge.lean` and `Constant6aUpperBound/Basic.lean` are copied verbatim from `FormalConjectures/OptimizationConstants/6a.lean` at commit `08428abdc29fc34c0175bb67431db3b3d0406801` [[FC2026]](#references), omitting only `FormalConjecturesUtil` benchmark attributes (`@[optimization_constant]`, `@[category]`) so `Challenge.lean` imports solely Mathlib.
+The definition `Constant6a.C6a` and theorem statement `Constant6a.c6a_upper_bound` in `Challenge.lean` and `Constant6aUpperBound/Basic.lean` are copied verbatim from [`FormalConjectures/OptimizationConstants/6a.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OptimizationConstants/6a.lean) (verified at commit `08428abdc29fc34c0175bb67431db3b3d0406801`) [[FC2026]](#references), omitting only `FormalConjecturesUtil` benchmark attributes (`@[optimization_constant]`, `@[category]`) so `Challenge.lean` imports solely Mathlib.
 
 ## Repository Map
 
@@ -65,10 +65,10 @@ The repository follows the Palomar statement/solution workflow. When a snapshot 
 - **[F1995]** Péter Frankl, *Extremal set systems*, in R. L. Graham, M. Grötschel, and L. Lovász (eds.), *Handbook of Combinatorics*, Vol. 2, Elsevier, Amsterdam, 1995, pp. 1293–1329.
 - **[BS2015]** Henning Bruhn and Oliver Schaudt, *The Journey of the Union-Closed Sets Conjecture*, *Graphs and Combinatorics* **31**(6) (2015), 2043–2074 ([arXiv:1309.3297](https://arxiv.org/abs/1309.3297)).
 - **[Tao6a]** Terence Tao (ed.), *Optimization Problem 6a: Union-closed sets constant*, [teorth.github.io/optimizationproblems/constants/6a.html](https://teorth.github.io/optimizationproblems/constants/6a.html).
-- **[FC2026]** The Formal Conjectures Authors, `FormalConjectures/OptimizationConstants/6a.lean`, [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures) (commit `08428abdc29fc34c0175bb67431db3b3d0406801`).
+- **[FC2026]** The Formal Conjectures Authors, [`FormalConjectures/OptimizationConstants/6a.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OptimizationConstants/6a.lean), [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures) (commit `08428abdc29fc34c0175bb67431db3b3d0406801`).
 
 ## Provenance & License
 
-Formalized by **Samuel Bevins** and **Yunus Bidav** using a local swarm running `Qwen4-35B-A3B` and `Goedel-Prover-V2-8B`, and verified line-by-line by the authors against `google-deepmind/formal-conjectures`.
+Formalized by Samuel Bevins and Yunus Bidav using a local swarm running `Qwen4-35B-A3B` and `Goedel-Prover-V2-8B`, and verified against [`FormalConjectures/OptimizationConstants/6a.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OptimizationConstants/6a.lean) in [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures).
 
-Licensed under the Apache License 2.0 (see `LICENSE`), matching `google-deepmind/formal-conjectures`.
+Licensed under the Apache License 2.0 (see `LICENSE`), matching [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures).

@@ -43,9 +43,9 @@ sources:
       Surveys Frankl's union-closed sets conjecture and records the standard power-set
       tightness construction P(U) showing the 1/2 bound is sharp.
   - title: "Formal Conjectures (FormalConjectures/OptimizationConstants/6a.lean, commit 08428abdc29fc34c0175bb67431db3b3d0406801)"
-    id: "https://github.com/google-deepmind/formal-conjectures"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OptimizationConstants/6a.lean"
     type: "formalization"
-    location: "https://github.com/google-deepmind/formal-conjectures"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OptimizationConstants/6a.lean"
     relationship: "adapts"
     note: >-
       Copies the definition Constant6a.C6a and theorem statement Constant6a.c6a_upper_bound
@@ -89,7 +89,8 @@ automation:
   spend_usd: "not tracked"
   notes: >-
     Formalized using a local swarm running Qwen4-35B-A3B and Goedel-Prover-V2-8B,
-    and verified line-by-line by Samuel Bevins and Yunus Bidav.
+    and verified against FormalConjectures/OptimizationConstants/6a.lean in
+    google-deepmind/formal-conjectures by Samuel Bevins and Yunus Bidav.
 
 fidelity:
   divergences: "none known"
@@ -100,10 +101,10 @@ review:
     - "Samuel Bevins"
     - "Yunus Bidav"
   notes: >-
-    Verified line-by-line against FormalConjectures/OptimizationConstants/6a.lean
-    (#print axioms returning only propext, Classical.choice, and Quot.sound,
-    non-vacuity BddAbove / 0 <= C6a check, planted false-bound rejection, and
-    independent kernel replay).
+    Verified against FormalConjectures/OptimizationConstants/6a.lean in
+    google-deepmind/formal-conjectures (#print axioms returning only propext,
+    Classical.choice, and Quot.sound, non-vacuity BddAbove / 0 <= C6a check,
+    planted false-bound rejection, and independent kernel replay).
 
 alignment:
   namespace: "Constant6a"
