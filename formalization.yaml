@@ -78,9 +78,9 @@ status:
 automation:
   methods:
     - method: "agent"
-      models: []
+      models: ["Qwen4-35B-A3B", "Goedel-Prover-V2-8B"]
       framework: "local swarm"
-      tool_setup: "Local swarm with Lean 4 kernel verification"
+      tool_setup: "Local swarm (Qwen4-35B-A3B and Goedel-Prover-V2-8B) with Lean 4 kernel verification"
       cost:
         wall_time: "< 10 minutes"
         spend_usd: "not tracked"
@@ -88,8 +88,8 @@ automation:
       prompting_notes: "n/a"
   spend_usd: "not tracked"
   notes: >-
-    Formalized with a local swarm and verified line-by-line by
-    Samuel Bevins and Yunus Bidav.
+    Formalized using a local swarm running Qwen4-35B-A3B and Goedel-Prover-V2-8B,
+    and verified line-by-line by Samuel Bevins and Yunus Bidav.
 
 fidelity:
   divergences: "none known"
