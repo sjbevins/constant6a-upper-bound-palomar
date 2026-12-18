@@ -1,17 +1,25 @@
+/-
+Copyright 2026 The Formal Conjectures Authors, Samuel Bevins, and Yunus Bidav.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-/
 module
 
-public import PalomarTemplate
-
-public section
+public import Constant6aUpperBound
 
 /-!
-# Proved solution
+# Palomar Comparator Solution Entrypoint (`Constant6a.c6a_upper_bound`)
 
-This module may import the full proof development. Comparator checks that the
-declaration below has exactly the same statement as its counterpart in
-`Challenge.lean` and uses only the permitted axioms.
+Re-exports `Constant6a.C6a` and the kernel-verified proof `Constant6a.c6a_upper_bound`
+from `Constant6aUpperBound` so `lake comparator` compares `Solution` against `Challenge`.
 -/
-
-theorem PalomarTemplate.main_result (n : ℕ) : n + n = 2 * n := by
-  exact add_self_eq_two_mul n
-
