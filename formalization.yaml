@@ -21,7 +21,7 @@ classification:
   msc2020: ["05D05"]
 
 sources:
-  - title: "Extremal set systems, in Handbook of Combinatorics, Vol. 2, pp. 1293-1329"
+  - title: "Extremal set systems, in Handbook of Combinatorics, Vol. 2, pp. 1293-1329 (1995)"
     authors:
       - "Péter Frankl"
     type: "book chapter"
@@ -31,6 +31,17 @@ sources:
       power set {empty, {0}}, where |A| = 2 and every natural number belongs to at
       most 1 member of A.
     author_endorsement: "not-contacted"
+  - title: "The Journey of the Union-Closed Sets Conjecture, Graphs and Combinatorics 31(6), 2043-2074 (2015)"
+    authors:
+      - "Henning Bruhn"
+      - "Oliver Schaudt"
+    id: "https://arxiv.org/abs/1309.3297"
+    type: "survey article"
+    location: "https://arxiv.org/abs/1309.3297"
+    relationship: "background"
+    note: >-
+      Surveys Frankl's union-closed sets conjecture and records the standard power-set
+      tightness construction P(U) showing the 1/2 bound is sharp.
   - title: "Formal Conjectures (FormalConjectures/OptimizationConstants/6a.lean, commit 08428abdc29fc34c0175bb67431db3b3d0406801)"
     id: "https://github.com/google-deepmind/formal-conjectures"
     type: "formalization"
