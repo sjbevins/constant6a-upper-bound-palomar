@@ -58,6 +58,8 @@ ruby scripts/validate-formalization.rb
 ./scripts/verify-comparator.sh
 ```
 
+The repository follows the Palomar statement/solution workflow. When a snapshot is ready for registry review, submit its immutable commit through the [Palomar submission form](https://submit.palomar-registry.org/).
+
 ## References
 
 - **[F1995]** Péter Frankl, *Extremal set systems*, in R. L. Graham, M. Grötschel, and L. Lovász (eds.), *Handbook of Combinatorics*, Vol. 2, Elsevier, Amsterdam, 1995, pp. 1293–1329.
